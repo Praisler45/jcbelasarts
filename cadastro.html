@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro - JCBELASARTS</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Cadastro</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+  <main>
+    <form onsubmit="cadastrarUsuario(event)">
+      <label>Nome:</label><br>
+      <input type="text" id="nome" required><br>
+      <label>Email:</label><br>
+      <input type="email" id="email" required><br>
+      <label>Senha:</label><br>
+      <input type="password" id="senha" required><br>
+      <button type="submit">Cadastrar</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2025 JCBELASARTS</p>
+  </footer>
+</body>
+</html>

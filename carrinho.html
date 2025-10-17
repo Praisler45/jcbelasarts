@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrinho - JCBELASARTS</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="script.js" defer></script>
+</head>
+<body onload="carregarCarrinho()">
+  <header>
+    <h1>Carrinho de Compras</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+    </nav>
+  </header>
+  <main>
+    <ul id="lista-carrinho"></ul>
+    <p><strong>Total:</strong> R$ <span id="total">0.00</span></p>
+    <button onclick="finalizarPedido()">Finalizar Pedido via WhatsApp</button>
+  </main>
+  <footer>
+    <p>&copy; 2025 JCBELASARTS</p>
+  </footer>
+</body>
+</html>

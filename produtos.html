@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Produtos - JCBELASARTS</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="script.js" defer></script>
+</head>
+<body onload="verificarLogin()">
+  <header>
+    <h1>Produtos</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="carrinho.html">Carrinho</a>
+      <a href="login.html">Sair</a>
+    </nav>
+  </header>
+  <main>
+    <div class="produto">
+      <img src="imagens/tricoline.jpg" alt="Tricoline Floral">
+      <h3>Kit Tricoline Floral</h3>
+      <p>R$ 29,90</p>
+      <button onclick="adicionarAoCarrinho('Kit Tricoline Floral', 29.90)">Comprar</button>
+    </div>
+    <div class="produto">
+      <img src="imagens/painel.jpg" alt="Painel Infantil">
+      <h3>Painel Digital Infantil</h3>
+      <p>R$ 19,90</p>
+      <button onclick="adicionarAoCarrinho('Painel Digital Infantil', 19.90)">Comprar</button>
+    </div>
+    <div class="produto">
+      <img src="imagens/manta.jpg" alt="Manta R2">
+      <h3>Manta R2</h3>
+      <p>R$ 24,90</p>
+      <button onclick="adicionarAoCarrinho('Manta R2', 24.90)">Comprar</button>
+    </div>
+    <div class="produto">
+      <img src="imagens/cortador.jpg" alt="Cortador Circular">
+      <h3>Cortador Circular</h3>
+      <p>R$ 39,90</p>
+      <button onclick="adicionarAoCarrinho('Cortador Circular', 39.90)">Comprar</button>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2025 JCBELASARTS</p>
+  </footer>
+</body>
+</html>

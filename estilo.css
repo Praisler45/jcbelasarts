@@ -1,0 +1,135 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fffafa; /* Rosa muito claro */
+  color: #333333;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #f8cdd5; /* Rosa claro */
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #d94f4f;
+}
+
+header h1 {
+  color: #d94f4f;
+  font-size: 2em;
+}
+
+/* Menu de navegação */
+nav {
+  background-color: #ffffff;
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #f8cdd5;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #d94f4f;
+  font-weight: bold;
+  font-size: 1em;
+}
+
+nav a:hover {
+  color: #a8324f;
+}
+
+/* Conteúdo principal */
+main {
+  padding: 20px;
+  background-color: #fff0f5; /* Fundo rosa suave */
+}
+
+/* Produtos */
+.produto {
+  background-color: #ffffff;
+  border: 1px solid #f8cdd5;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 15px;
+  width: 220px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.produto img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.produto h3 {
+  color: #d94f4f;
+  margin: 10px 0;
+}
+
+.produto p {
+  font-size: 1em;
+  margin-bottom: 10px;
+}
+
+.produto button {
+  background-color: #d94f4f;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.produto button:hover {
+  background-color: #a8324f;
+}
+
+/* Formulários */
+form {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #f8cdd5;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: auto;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  background-color: #d94f4f;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #a8324f;
+}
+
+/* Rodapé */
+footer {
+  background-color: #f8cdd5;
+  color: #333333;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  border-top: 2px solid #d94f4f;
+}
